@@ -1,0 +1,14 @@
+[project]
+name = "issue-inspector"
+version = "0.1.0"
+description = "Issue Inspector — Next.js + React app; Python tooling managed by uv"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.uv.scripts]
+# Example: run Next.js dev server via uv (invokes npm under the hood)
+# dev = "npm run dev"
